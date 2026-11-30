@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Wins</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <div>
+        <p class="eyebrow" id="today"></p>
+        <h1>Daily Wins</h1>
+      </div>
+      <div class="progress" aria-label="Task progress">
+        <strong id="progress-count">0 / 0</strong>
+        <span>complete</span>
+      </div>
+    </header>
+
+    <form id="task-form" class="task-form" autocomplete="off">
+      <label class="sr-only" for="task-input">Add a task</label>
+      <input
+        id="task-input"
+        name="task"
+        type="text"
+        placeholder="What is one win for today?"
+        maxlength="120"
+        required
+      >
+      <button class="add-button" type="submit" aria-label="Add task">
+        <span aria-hidden="true">+</span>
+        <span>Add</span>
+      </button>
+    </form>
+
+    <section class="task-section" aria-labelledby="task-heading">
+      <div class="section-heading">
+        <h2 id="task-heading">Today</h2>
+        <button id="clear-completed" class="text-button" type="button" hidden>
+          Clear completed
+        </button>
+      </div>
+
+      <ul id="task-list" class="task-list"></ul>
+
+      <div id="empty-state" class="empty-state">
+        <div class="empty-mark" aria-hidden="true">✓</div>
+        <p>Add your first win for today.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
