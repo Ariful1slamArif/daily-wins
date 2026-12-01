@@ -1,5 +1,7 @@
 # Daily Wins
 
+**Live demo:** [Nextstep](https://precious-daffodil-c68d89.netlify.app/) · Password: `My-Drop-Site` (temporary link expires in about an hour unless claimed).
+
 A simple, mobile-friendly daily task list built with plain HTML, CSS, and JavaScript. Add tasks, mark wins complete, remove items, and keep everything saved in your browser with `localStorage`.
 
 ## Features
